@@ -1,2 +1,2 @@
-**# Justificación de la aplicación**
+# Justificacion de la aplicacion
 Se consideró este reto en un principio porque tuvimos la experiencia de tratar con sitios que ofrecen bolsa de trabajo mundial. Sin embargo creímos en la idea de un sitio como tal pero que involucrara a la sociedad del municipio exclusivamente con la diferencia de que abriría campo para las áreas más excluidas de los sitios que conocíamos como lo es, los empleos que no requieren necesariamente de profesionistas.
