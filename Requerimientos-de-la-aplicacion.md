@@ -4,6 +4,6 @@
 * 	Registrarse como empresa (reclutador).
 * 	Catálogo de empresas.
 * 	Buscar vacantes.
-*       Seleccionar
+*       Seleccionar.
 *  	Contacto con la empresa.
 *  	Solicitar contacto con la empresa
