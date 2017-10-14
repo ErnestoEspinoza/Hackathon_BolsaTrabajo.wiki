@@ -1,9 +1,10 @@
 # Requerimientos de la aplicacion
-* 	Ofertas de vacantes.
-* 	Registrarse como usuario( ingresar información necesaria)
-* 	Registrarse como empresa (reclutador).
-* 	Catálogo de empresas.
-* 	Buscar vacantes.
-*       Seleccionar.
-*  	Contacto con la empresa.
-*  	Solicitar contacto con la empresa
+•	Catálogo de ofertas de empleo.
+•	Catálogo de usuarios que buscan empleo.
+•	Catálogo de empresas.
+•	Publicar, modificar y eliminar vacantes.
+•	Buscar (consultar) vacantes.
+	Seleccionar
+	Contacto con la empresa.
+	Solicitar contacto con la empresa
+
